@@ -30,4 +30,6 @@ Feature: Practice Form
   Scenario: Validacion de formulario incompleto
     Given el usuario navega al Practice Form
     When hace clic en Submit
-    Then los campos obligatorios deben marcarse en rojo
+    Then el modal no debe aparecer
+    And los campos obligatorios deben marcarse en rojo
+

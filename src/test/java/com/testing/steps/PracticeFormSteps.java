@@ -78,6 +78,11 @@ public class PracticeFormSteps {
     public void modalDebeMostrarNombre(String esperado) {
         assertTrue(formPage.getModalName().contains(esperado));
     }
+    @Then("el modal no debe aparecer")
+    public void modalNoDebeAparecer() {
+        assertTrue(formPage.modalShouldNotAppear(),
+                "El modal apareció, pero no debería.");
+    }
 
     @Then("los campos obligatorios deben marcarse en rojo")
     public void camposEnRojo() {

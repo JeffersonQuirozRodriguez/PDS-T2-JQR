@@ -12,9 +12,7 @@ public class PracticeFormPage extends PageObject {
     private By currentAddressField = By.id("currentAddress");
 
     private By submitButton = By.id("submit");
-    // Modal
     private By modalWrapper = By.id("example-modal-sizes-title-lg");
-    private By modalContent = By.cssSelector(".table-responsive td");
 
 
     public void openPage() {
